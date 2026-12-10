@@ -1,4 +1,4 @@
-RecordCount: 710
+RecordCount: 719
 
 console rmx2 7
    1
@@ -36,11 +36,11 @@ console rmx2 7
   20,U,C
   26,R
   20,R,X
-  45,R
-  20,R,U,X
-   5,R
-  20,U,X
-  40,D
+  24,R
+  16,R,X
+  17,R,U,C
+
+  45,D
   35,L
   20,L,U,X
   35,R
@@ -152,4 +152,4 @@ console rmx2 7
    7,R
   15,R,U,X
  136
-ChapterTime: 0:52.955(3115)
+ChapterTime: 0:52.479(3087)
