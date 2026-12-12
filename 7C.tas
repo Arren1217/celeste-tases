@@ -1,4 +1,4 @@
-RecordCount: 894
+RecordCount: 950
 
 console rmx2 7
    1
@@ -6,27 +6,27 @@ console rmx2 7
 #Start
 #lvl_01
   61
-  10,R,D,X
-  15,R,J
+   5,R
+  11,R,J
+   8,U,X
+   8,R,J
+  26,L,J
   10,U,X
-  25,L,J
+  30,L,J
   12,U,X
-  15,J
-  15,L
-  14,U,X
   60,R,J
-   8
+  11
    2,R,X
   12
   10,U,X
    8
   31,R,J
   11,U,X
-  34,R,J
+  35,R,J
   12,U,X
   33,R,J
   12,U,X
-  65,R,J
+  63,R,J
   20,R,V
   13,R
   26,R,V
@@ -58,7 +58,6 @@ console rmx2 7
    8,R,J
   14,R,D,X
   37,R,J
-   0
   10,D,C
   15
   37,R,J
@@ -152,4 +151,4 @@ console rmx2 7
    7,R
   15,R,U,X
  136,R
-ChapterTime: 0:48.161(2833)
+ChapterTime: 0:48.144(2832)
