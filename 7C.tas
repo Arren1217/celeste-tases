@@ -1,4 +1,4 @@
-RecordCount: 767
+RecordCount: 853
 
 console rmx2 7
    1
@@ -32,27 +32,27 @@ console rmx2 7
   26,R,V
    9,R,D
  203
-  18,U,X
-  20,U,C
-  26,R
-  20,R,X
-  24,R
-  16,R,X
-  17,R,U,C
-  45,D
-  35,L
-  20,L,U,X
-  35,R
+  11,L
+  10,R,C
+   2,R
+  21,R,J
   20,R,U,X
-   5,R
-  15,U,X
-  14,R,G
-  20,R,J,G
-  12
-   5,R,X
-  30,R,J
-  20,R,U,X
- 180
+  16,R,U,C
+   5,R,U,C
+   7,R,J,G
+   2
+  23,R
+  15,R,X
+  15,R,U,C
+  19,L
+  10,R
+  15,R,V
+  15,R,Z
+  15,R,D,X
+  15,R,J
+  11,R,D,X
+  12,D,C
+ 177
   10,R,J
   16,R,U,X
   11,R,C
@@ -145,11 +145,11 @@ console rmx2 7
    9,R,D,X
   15,R,J
   12,R,D,X
-  13,R,J
+  13,R,D,J
   11,R,D,X
   22,R,J
   15,R,X
    7,R
   15,R,U,X
  136
-ChapterTime: 0:51.748(3044)
+ChapterTime: 0:49.011(2883)
